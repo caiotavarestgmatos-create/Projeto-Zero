@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        <h1>My blog</h1>
+        <h2>By: Caio Tavares</h2>
+        <P>Welcome to my<strong>Personal blog</strong>. Here you'll find more<strong>about me</strong>.</P>
+    </p>
+    
+   <p>
+    I'm learning web development on FASIPE.
+    There are some skills that I'm learning.
+
+    <ul>
+        <li>
+        <li>Estruct</li>
+        <li>Semantic</li>
+        </ul>
+    </li>
+    <li>CSS</li>
+    <li>Javascript</li>
+     </ul>    
+    </p> 
+</body>
+</html>
